@@ -1,60 +1,117 @@
+
 <div align="center">
 
-<img src="./iron-suit.svg" width="100%" alt="Iron Suit assembling — Adarsh" />
+<img src="./iron-suit.svg" width="100%" alt="Iron Man Suit Assembly"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=FFD700&center=true&vCenter=true&width=760&lines=J.A.R.V.I.S.%2C+run+a+diagnostic+%F0%9F%A4%96;Genius.+Billionaire.+Coder.+%E2%9A%A1;Part+of+the+journey+is+the+end;Proof+that+Adarsh+has+a+heart+%E2%9D%A4%EF%B8%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=J.A.R.V.I.S.+SYSTEM+ONLINE;WELCOME+BACK%2C+MR.+STARK;ARC+REACTOR+%3A%3A+100%25+POWER;SUIT+UP+%7C+BUILD+%7C+INNOVATE;THERE+IS+ALWAYS+A+WAY" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=adarshydv010&style=for-the-badge&color=9e1515&label=SUIT+VISITORS"/>
+<img src="https://img.shields.io/github/followers/adarshydv010?style=for-the-badge&logo=github&color=gold&label=FOLLOWERS"/>
+<img src="https://img.shields.io/badge/J.A.R.V.I.S.-ONLINE-00D9FF?style=for-the-badge&logo=probot&logoColor=black"/>
+
+</div>
+
+---
+
+## 🔴 01 / SYSTEM IDENTIFICATION
+
+```yaml
+Name: Adarsh
+Alias: The Developer
+Organization: Stark Industries
+Role: Student | Developer | Tech Enthusiast
+
+Current Mission:
+  - Mastering Programming
+  - Exploring Artificial Intelligence
+  - Building Real World Projects
+  - Developing Something Extraordinary
+
+System Status: LEARNING IN PROGRESS
+Arc Reactor: FULLY CHARGED
+```
+
+> "Sometimes you gotta run before you can walk."
+
+I'm a tech enthusiast passionate about turning ideas into reality through code. Exploring AI, automation, cybersecurity and web development — one project at a time.
+
+---
+
+## 🦾 02 / IRON MAN SUIT ARSENAL
+
+<div align="center">
+
+### ⚙️ MARK SERIES — TECHNOLOGY LOADOUT
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp,java,git,github,vscode&theme=dark&perline=5"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MARK--I-HTML%20%7C%20CSS%20%7C%20JavaScript-8B0000?style=for-the-badge&logo=html5&logoColor=FFD700"/>
+<img src="https://img.shields.io/badge/MARK--II-Python%20%7C%20C%20%7C%20C++-B8860B?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MARK--III-Java%20%7C%20Git-151515?style=for-the-badge&logo=java&logoColor=FFD700"/>
+
+<img src="https://img.shields.io/badge/J.A.R.V.I.S.-AI%20%26%20AUTOMATION-00BFFF?style=for-the-badge&logo=openai&logoColor=white"/>
+
+</div>
+
+---
+
+## 🤖 03 / J.A.R.V.I.S. SYSTEM DIAGNOSTICS
+
+<div align="center">
+
+### GITHUB PERFORMANCE REPORT
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=adarshydv010&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B12&title_color=FFD700&icon_color=00D9FF&text_color=FFFFFF"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshydv010&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B12&title_color=FFD700&text_color=FFFFFF"/>
+
+<br/><br/>
+
+### 🔥 ARC REACTOR — CONTRIBUTION STREAK
+
+<img src="https://streak-stats.demolab.com/?user=adarshydv010&theme=tokyonight&hide_border=true&background=080B12&ring=FFD700&fire=FF3B30&currStreakLabel=00D9FF&sideLabels=FFD700" width="90%"/>
+
+<br/><br/>
+
+### 📡 LIVE DEVELOPMENT ACTIVITY
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshydv010&bg_color=080B12&color=00D9FF&line=FFD700&point=FF3B30&area=true&hide_border=true&custom_title=STARK%20INDUSTRIES%20%7C%20ACTIVITY%20MONITOR" width="100%"/>
+
+</div>
+
+---
+
+## 🛠️ 04 / CURRENT OPERATIONS
+
+| Project | Mission Status |
+|:---|:---|
+| Artificial Intelligence | Exploring |
+| Web Development | Building |
+| Python Automation | Developing |
+| Cybersecurity | Researching |
+| Open Source | Ready to contribute |
+
+---
+
+## 🌐 05 / CONNECT TO STARK NETWORK
+
+<div align="center">
+
+<a href="https://github.com/adarshydv010">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=adarshydv010&label=%F0%9F%91%80%20Profile%20Views&color=b8860b&style=for-the-badge" alt="profile views" />
-<img src="https://img.shields.io/github/followers/adarshydv010?label=%F0%9F%A6%B8%20Followers&style=for-the-badge&color=7a0c0c" alt="followers" />
-
-</div>
-
----
-
-## 🔴🟡 Hey, I'm Adarsh
-
-🦾 Building my own suit, one line of code at a time
-🤖 Interested in AI, web development, and everything tech
-🛠️ *"Sometimes you gotta run before you can walk."*
-⚡ Arc reactor status: **fully charged** — learning something new every day
-🎯 Mission: turn ideas into products the world actually uses
-
----
-
-## 🦾 Suit Arsenal — Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp,java,git,github,vscode&theme=dark" alt="tech stack" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Mark%20I-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-7a0c0c?style=for-the-badge&logo=javascript&logoColor=ffd700" />
-<img src="https://img.shields.io/badge/Mark%20II-Python%20%C2%B7%20C%2B%2B-b8860b?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/J.A.R.V.I.S.-AI%20%26%20Automation-1a0000?style=for-the-badge&logo=openai&logoColor=ffd700" />
-
-</div>
-
----
-
-## 📊 Suit Diagnostics — GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=adarshydv010&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ffd700&icon_color=e94560" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshydv010&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ffd700" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=adarshydv010&theme=tokyonight&hide_border=true&background=0d1117&ring=ffd700&fire=e94560&currStreakLabel=ffd700" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshydv010&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=ffd700&line=7a0c0c&point=ffffff" width="100%" alt="Activity graph" />
+<a href="mailto:your-email@example.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
@@ -62,10 +119,12 @@
 
 <div align="center">
 
-### 🦸 Avengers, assemble — open to collabs & building together
+### 🔴🟡 STARK INDUSTRIES — END OF TRANSMISSION
 
-*"I love you 3000."* ❤️
+**"I am Iron Man."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b8860b,50:7a0c0c,100:1a0000&height=120&section=footer" width="100%" />
+*Building the future, one line of code at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,35:8B0000,70:B8860B,100:00BFFF&height=130&section=footer" width="100%"/>
 
 </div>
