@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+  <title id="title">ADARSH — Stark Industries Iron Suit</title>
+  <desc id="desc">A cinematic red and gold armored suit with a glowing cyan arc reactor, animated HUD rings and Stark-inspired diagnostics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03070d"/><stop offset=".48" stop-color="#17070a"/><stop offset="1" stop-color="#050a12"/></linearGradient>
+    <radialGradient id="backGlow"><stop stop-color="#087da8" stop-opacity=".35"/><stop offset=".55" stop-color="#10253c" stop-opacity=".12"/><stop offset="1" stop-color="#02050a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="armorRed" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ff7770"/><stop offset=".18" stop-color="#c9272d"/><stop offset=".48" stop-color="#790d18"/><stop offset=".72" stop-color="#e13a36"/><stop offset="1" stop-color="#450810"/></linearGradient>
+    <linearGradient id="armorRedDark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a91d27"/><stop offset=".5" stop-color="#4e0811"/><stop offset="1" stop-color="#21050b"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff1a6"/><stop offset=".2" stop-color="#e9b943"/><stop offset=".48" stop-color="#a96b12"/><stop offset=".72" stop-color="#f5d36a"/><stop offset="1" stop-color="#70400a"/></linearGradient>
+    <linearGradient id="goldFace" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0a0"/><stop offset=".45" stop-color="#d7a63d"/><stop offset="1" stop-color="#87500e"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d4e4ee"/><stop offset=".35" stop-color="#526879"/><stop offset=".7" stop-color="#182b3b"/><stop offset="1" stop-color="#a5bac6"/></linearGradient>
+    <radialGradient id="reactor"><stop stop-color="#fff"/><stop offset=".18" stop-color="#d9fbff"/><stop offset=".38" stop-color="#5ce4ff"/><stop offset=".7" stop-color="#009bd5" stop-opacity=".8"/><stop offset="1" stop-color="#0076ba" stop-opacity="0"/></radialGradient>
+    <filter id="cyanGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="goldGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="microGrid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#55c9ef" stroke-opacity=".09" stroke-width="1"/></pattern>
+    <clipPath id="screen"><rect x="0" y="0" width="1200" height="460" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="1200" height="460" fill="url(#bg)"/>
+    <rect width="1200" height="460" fill="url(#microGrid)"/>
+    <ellipse cx="600" cy="226" rx="350" ry="290" fill="url(#backGlow)"/>
+    <path d="M0 92H1200M0 368H1200" stroke="#d5a43a" stroke-opacity=".18"/>
+    <path d="M34 22H260M940 22H1166M34 438H260M940 438H1166" stroke="#28c9f3" stroke-width="2" stroke-opacity=".55"/>
+
+    <!-- Rotating holographic targeting rings -->
+    <g transform="translate(600 214)" fill="none">
+      <circle r="196" stroke="#1bc8f5" stroke-opacity=".22" stroke-width="1" stroke-dasharray="2 10"/>
+      <circle r="180" stroke="#1bc8f5" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="44 16"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/></circle>
+      <circle r="164" stroke="#d9a83d" stroke-opacity=".45" stroke-width="2" stroke-dasharray="3 18"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/></circle>
+      <circle r="145" stroke="#22c9f5" stroke-opacity=".28" stroke-width="1" stroke-dasharray="70 12 4 12"><animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="42s" repeatCount="indefinite"/></circle>
+      <path d="M-215 0H-188M188 0H215M0-215V-188M0 188V215" stroke="#48d9ff" stroke-width="2"/>
+    </g>
+
+    <!-- Suit silhouette / shoulder armor -->
+    <g stroke="#31070d" stroke-width="4" stroke-linejoin="round">
+      <!-- rear neck and collar -->
+      <path d="M536 125L664 125L688 183L650 220H550L512 183Z" fill="url(#steel)"/>
+      <path d="M542 130L600 151L658 130L644 183L600 201L556 183Z" fill="url(#armorRedDark)"/>
+      <!-- left shoulder -->
+      <path d="M515 157L448 151L378 183L330 260L363 310L463 285L530 218Z" fill="url(#armorRed)"/>
+      <path d="M448 160L391 191L359 250L385 264L430 224L488 205Z" fill="url(#gold)" stroke-width="3"/>
+      <path d="M354 251L382 267L369 301L339 285Z" fill="url(#steel)"/>
+      <!-- right shoulder -->
+      <path d="M685 157L752 151L822 183L870 260L837 310L737 285L670 218Z" fill="url(#armorRed)"/>
+      <path d="M752 160L809 191L841 250L815 264L770 224L712 205Z" fill="url(#gold)" stroke-width="3"/>
+      <path d="M846 251L818 267L831 301L861 285Z" fill="url(#steel)"/>
+      <!-- torso armor -->
+      <path d="M490 183L536 166L600 190L664 166L710 183L744 270L706 355L650 397L600 414L550 397L494 355L456 270Z" fill="url(#armorRed)"/>
+      <path d="M490 190L545 181L600 205L655 181L710 190L690 260L650 291L600 276L550 291L510 260Z" fill="url(#gold)" stroke-width="3"/>
+      <path d="M510 265L550 295L600 282L650 295L690 265L706 354L650 390L600 404L550 390L494 354Z" fill="url(#armorRedDark)"/>
+      <!-- central chest panels -->
+      <path d="M548 205L600 226L652 205L642 270L600 291L558 270Z" fill="url(#armorRed)" stroke="#f1c35b" stroke-width="2"/>
+      <path d="M550 300L580 317L600 310L620 317L650 300L637 371L600 391L563 371Z" fill="url(#gold)" stroke-width="2"/>
+      <!-- side rib plates -->
+      <path d="M485 278L522 300L532 358L500 337Z" fill="url(#gold)" stroke-width="2"/>
+      <path d="M715 278L678 300L668 358L700 337Z" fill="url(#gold)" stroke-width="2"/>
+      <!-- abdomen segmentation -->
+      <path d="M550 331L590 345L584 369L558 359Z" fill="url(#armorRed)" stroke-width="2"/>
+      <path d="M650 331L610 345L616 369L642 359Z" fill="url(#armorRed)" stroke-width="2"/>
+      <!-- helmet outer shell -->
+      <path d="M600 25C535 25 496 64 493 119L501 177L531 213L600 235L669 213L699 177L707 119C704 64 665 25 600 25Z" fill="url(#armorRed)" stroke="#33060c" stroke-width="5"/>
+      <path d="M600 37C548 37 514 69 512 119L519 164L548 195L600 214L652 195L681 164L688 119C686 69 652 37 600 37Z" fill="url(#goldFace)" stroke="#5d3108" stroke-width="3"/>
+      <!-- helmet crown red center -->
+      <path d="M600 37C548 37 514 69 512 119L535 111L555 77L600 68L645 77L665 111L688 119C686 69 652 37 600 37Z" fill="url(#armorRed)" stroke="#510b12" stroke-width="2"/>
+      <path d="M535 112L565 119L584 137L574 157L548 153L522 139Z" fill="url(#gold)" stroke-width="2"/>
+      <path d="M665 112L635 119L616 137L626 157L652 153L678 139Z" fill="url(#gold)" stroke-width="2"/>
+      <!-- faceplate / jaw -->
+      <path d="M548 153L574 159L600 170L626 159L652 153L644 190L600 211L556 190Z" fill="url(#goldFace)" stroke="#71430c" stroke-width="3"/>
+      <path d="M576 178L600 184L624 178L618 196L600 202L582 196Z" fill="url(#armorRedDark)" stroke-width="2"/>
+      <!-- brow and eye sockets -->
+      <path d="M527 126L568 125L585 140L577 151L545 146Z" fill="#4b260c" stroke="#f2cf70" stroke-width="2"/>
+      <path d="M673 126L632 125L615 140L623 151L655 146Z" fill="#4b260c" stroke="#f2cf70" stroke-width="2"/>
+    </g>
+
+    <!-- Eye slits illuminate after assembly -->
+    <g fill="#d9fbff" filter="url(#cyanGlow)">
+      <path d="M535 132L570 132L581 140L574 145L544 141Z" opacity=".95"><animate attributeName="opacity" values=".25;1;.7;1" dur="2.8s" repeatCount="indefinite"/></path>
+      <path d="M665 132L630 132L619 140L626 145L656 141Z" opacity=".95"><animate attributeName="opacity" values=".25;1;.7;1" dur="2.8s" repeatCount="indefinite"/></path>
+    </g>
+
+    <!-- Arc reactor with rotating segments -->
+    <g transform="translate(600 265)">
+      <circle r="66" fill="url(#reactor)" opacity=".7"><animate attributeName="r" values="58;72;58" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle r="39" fill="#071b29" stroke="#e9c15a" stroke-width="5"/>
+      <circle r="31" fill="none" stroke="#54ddff" stroke-width="3" stroke-dasharray="12 5"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/></circle>
+      <path d="M0-25L7-8L24-5L11 7L15 24L0 15L-15 24L-11 7L-24-5L-7-8Z" fill="#dffaff" filter="url(#cyanGlow)"/>
+      <circle r="8" fill="#fff" filter="url(#cyanGlow)"/>
+    </g>
+
+    <!-- Side repulsor light accents -->
+    <g fill="none" stroke="#31d8ff" stroke-width="3" filter="url(#cyanGlow)" opacity=".75">
+      <path d="M390 265L340 285M810 265L860 285"/>
+      <path d="M420 319L382 342M780 319L818 342" stroke-opacity=".5"/>
+    </g>
+
+    <!-- Left HUD panel -->
+    <g font-family="Consolas,monospace">
+      <text x="48" y="66" fill="#4bdcff" font-size="16" letter-spacing="3">STARK INDUSTRIES</text>
+      <text x="48" y="91" fill="#9eb9c8" font-size="10" letter-spacing="2">PERSONAL ARMOR SYSTEM</text>
+      <path d="M48 108H278L296 126" fill="none" stroke="#39c9f4" stroke-opacity=".65"/>
+      <text x="48" y="151" fill="#dcb34e" font-size="12" letter-spacing="2">SUIT STATUS</text>
+      <text x="48" y="178" fill="#e9f8ff" font-size="18" font-weight="bold">ONLINE</text>
+      <rect x="48" y="191" width="190" height="5" rx="2" fill="#243747"/>
+      <rect x="48" y="191" width="178" height="5" rx="2" fill="#21cafa"><animate attributeName="width" values="165;180;165" dur="3s" repeatCount="indefinite"/></rect>
+      <text x="48" y="222" fill="#8fa9b9" font-size="10">POWER CORE</text>
+      <text x="238" y="222" text-anchor="end" fill="#4bdcff" font-size="11">100%</text>
+      <text x="48" y="278" fill="#dcb34e" font-size="12" letter-spacing="2">J.A.R.V.I.S.</text>
+      <text x="48" y="299" fill="#e9f8ff" font-size="13">All systems nominal</text>
+      <circle cx="55" cy="320" r="3" fill="#4bdcff"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+      <text x="67" y="324" fill="#4bdcff" font-size="10" letter-spacing="1">AI LINK ESTABLISHED</text>
+    </g>
+
+    <!-- Right HUD panel -->
+    <g font-family="Consolas,monospace" text-anchor="end">
+      <text x="1152" y="66" fill="#4bdcff" font-size="16" letter-spacing="3">MARK LXXXV</text>
+      <text x="1152" y="91" fill="#9eb9c8" font-size="10" letter-spacing="2">FLIGHT CONFIGURATION</text>
+      <path d="M1152 108H922L904 126" fill="none" stroke="#39c9f4" stroke-opacity=".65"/>
+      <text x="1152" y="151" fill="#dcb34e" font-size="12" letter-spacing="2">ARC REACTOR</text>
+      <text x="1152" y="178" fill="#e9f8ff" font-size="18" font-weight="bold">STABLE</text>
+      <text x="1152" y="222" fill="#8fa9b9" font-size="10">THRUST SYSTEM</text>
+      <text x="1152" y="241" fill="#4bdcff" font-size="11">READY FOR DEPLOYMENT</text>
+      <text x="1152" y="278" fill="#dcb34e" font-size="12" letter-spacing="2">PILOT IDENTIFIED</text>
+      <text x="1152" y="305" fill="#ffffff" font-size="22" font-weight="bold" letter-spacing="4">ADARSH</text>
+      <text x="1152" y="324" fill="#4bdcff" font-size="10" letter-spacing="2">AUTHORIZED USER</text>
+    </g>
+
+    <!-- Footer branding -->
+    <path d="M330 420H870" stroke="#d4a23b" stroke-opacity=".5"/>
+    <text x="600" y="446" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="bold" letter-spacing="6" fill="#e7bd59">SUIT UP  •  BUILD  •  INNOVATE</text>
+    <text x="48" y="414" font-family="Consolas,monospace" font-size="9" fill="#4bdcff" letter-spacing="2">SYS.VER 08.85.13</text>
+    <text x="1152" y="414" text-anchor="end" font-family="Consolas,monospace" font-size="9" fill="#4bdcff" letter-spacing="2">STARK TECH // 2026</text>
+    <rect x="1" y="1" width="1198" height="458" rx="18" fill="none" stroke="#b58b3a" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+</svg>
